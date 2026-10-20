@@ -1,6 +1,6 @@
 version = 1
 revision = 3
-requires-python = ">=3.12"
+requires-python = ">=3.12, !=3.14.1"
 
 [[package]]
 name = "asttokens"
@@ -286,12 +286,13 @@ wheels = [
 
 [[package]]
 name = "ltr-with-noisy-labels"
-version = "0.1.0"
-source = { virtual = "." }
+version = "0.1.1"
+source = { editable = "." }
 dependencies = [
     { name = "choix" },
     { name = "ipython" },
     { name = "networkx" },
+    { name = "pandas" },
     { name = "seaborn" },
 ]
 
@@ -300,6 +301,7 @@ requires-dist = [
     { name = "choix", specifier = ">=0.4.1" },
     { name = "ipython", specifier = ">=9.8.0" },
     { name = "networkx", specifier = ">=3.6.1" },
+    { name = "pandas", specifier = ">=2.0.0,<3.0.0" },
     { name = "seaborn", specifier = ">=0.13.2" },
 ]
 
