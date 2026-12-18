@@ -13,7 +13,7 @@ dependencies = [
     "ipython>=9.8.0",
     "networkx>=3.6.1",
     "seaborn>=0.13.2",
-    "pandas (>=2.0.0,<3.0.0)",
+    "pandas (>=2.0.0)",
 ]
 
 [tool.poetry.group.dev.dependencies]
